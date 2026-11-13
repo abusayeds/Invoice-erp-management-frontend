@@ -1,6 +1,4 @@
 /**
- * File: src/auth/roles.ts
- * Central definition of the application roles.
  *
  * The backend is the source of truth for a user's role and permissions (both
  * arrive in the login / my-profile response). These constants exist so the UI
